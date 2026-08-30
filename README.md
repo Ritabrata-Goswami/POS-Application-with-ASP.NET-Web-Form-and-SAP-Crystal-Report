@@ -7,3 +7,5 @@
 4. Build the solution and run. The project structure is now ready to work with.
 
 Knowledge of crystal report development will help you to design the invoice.
+
+  ![POS Crystal Report](./Files/Crystal_Report.png)
