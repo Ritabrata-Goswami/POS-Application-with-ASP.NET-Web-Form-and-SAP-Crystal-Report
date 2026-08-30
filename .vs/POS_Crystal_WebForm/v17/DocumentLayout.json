@@ -1,0 +1,124 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Working\\C#\\Practice\\POS_Crystal_WebForm\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1F3E37-ACF6-4EFD-BCDE-D1B3DAA30DE2}|D:\\Working\\C#\\Practice\\POS_Crystal_WebForm\\Crystal_POS|d:\\working\\c#\\practice\\pos_crystal_webform\\crystal_pos\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FA1F3E37-ACF6-4EFD-BCDE-D1B3DAA30DE2}|D:\\Working\\C#\\Practice\\POS_Crystal_WebForm\\Crystal_POS|solutionrelative:crystal_pos\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1F3E37-ACF6-4EFD-BCDE-D1B3DAA30DE2}|D:\\Working\\C#\\Practice\\POS_Crystal_WebForm\\Crystal_POS|d:\\working\\c#\\practice\\pos_crystal_webform\\crystal_pos\\crystalreport1.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{FA1F3E37-ACF6-4EFD-BCDE-D1B3DAA30DE2}|D:\\Working\\C#\\Practice\\POS_Crystal_WebForm\\Crystal_POS|solutionrelative:crystal_pos\\crystalreport1.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{955B4918-25F6-47BD-B1AE-ABF231FFF578}|POS_Crystal_WebForm\\POS_Crystal_WebForm.csproj|D:\\Working\\C#\\Practice\\POS_Crystal_WebForm\\pos_crystal_webform\\displaybill.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{955B4918-25F6-47BD-B1AE-ABF231FFF578}|POS_Crystal_WebForm\\POS_Crystal_WebForm.csproj|solutionrelative:pos_crystal_webform\\displaybill.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{955B4918-25F6-47BD-B1AE-ABF231FFF578}|POS_Crystal_WebForm\\POS_Crystal_WebForm.csproj|d:\\working\\c#\\practice\\pos_crystal_webform\\pos_crystal_webform\\displaybill.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{955B4918-25F6-47BD-B1AE-ABF231FFF578}|POS_Crystal_WebForm\\POS_Crystal_WebForm.csproj|solutionrelative:pos_crystal_webform\\displaybill.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{955B4918-25F6-47BD-B1AE-ABF231FFF578}|POS_Crystal_WebForm\\POS_Crystal_WebForm.csproj|D:\\Working\\C#\\Practice\\POS_Crystal_WebForm\\pos_crystal_webform\\addbill.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{955B4918-25F6-47BD-B1AE-ABF231FFF578}|POS_Crystal_WebForm\\POS_Crystal_WebForm.csproj|solutionrelative:pos_crystal_webform\\addbill.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{955B4918-25F6-47BD-B1AE-ABF231FFF578}|POS_Crystal_WebForm\\POS_Crystal_WebForm.csproj|D:\\Working\\C#\\Practice\\POS_Crystal_WebForm\\pos_crystal_webform\\addbill.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{955B4918-25F6-47BD-B1AE-ABF231FFF578}|POS_Crystal_WebForm\\POS_Crystal_WebForm.csproj|solutionrelative:pos_crystal_webform\\addbill.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CrystalReport1.rpt",
+              "DocumentMoniker": "D:\\Working\\C#\\Practice\\POS_Crystal_WebForm\\Crystal_POS\\CrystalReport1.rpt",
+              "RelativeDocumentMoniker": "Crystal_POS\\CrystalReport1.rpt",
+              "ToolTip": "D:\\Working\\C#\\Practice\\POS_Crystal_WebForm\\Crystal_POS\\CrystalReport1.rpt",
+              "RelativeToolTip": "Crystal_POS\\CrystalReport1.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPESURBVDhPrZRLaFxVHMZ/59w7k8lkJpmZTDJ5m1pJ2iY0JoWA0aKFUK1dtF2I2ampoggiSHAjaHFVRBA3FXSjuJFaqDbFCl1Z00JNMkmahGIe5lHznplM7rxn7sNFHp1JuvQPH/f\u002Bz\u002BX73fP4OPB/lmVZIr9v6XjhzKs9736WP/akWpieHLz63eUP9o8DqPmNq9TjP9r6bGfbYT\u002BKIhEU/A\u002BAfzdijHgrqvVcNn37\u002BvdfxrYia/nflfymrrGp7flTr1w42VaL112Mx1WEz\u002B3Am6dYMkvWspWdfK6zfT0ciW6GNlaSCW1zlyHzgQACkEKQSOXYjKWJ7FMyo\u002BN22jlxrK645\u002BJHl9u7ul9zl/kCu/4DwL0SIJ4kYD2a5MbALFoyy9me9z7tPv9G367tAHB31xQhUOS2sjLN71Y/q2KJ\u002BoCbrpYaOo9W0dVaw6G68uKSkmLHrr8AKIRASoFg\u002BymlJC5jPLDGuBm/zg9b3zIpBgn4SqjakcthQ5GPMfuAIHemKIQgYoSYNv5mSjzkYXKCX\u002BPX\u002BCX\u002BMxO5UeTO7IUoTIJUnJUOxVlZqjgrPcJe5jQtiWFapK0EwXSQgdQAhpKlyCzCMAxua7e4Ev6KSC6EJYwDQLX63NWXwGwD/KLS0Ta9YhGJ5ehP3GQmM4OOQTQVJbapoRs6mBAMD/H\u002BSi9fH7\u002BCoLgQ\u002BM2Hx52ZXM4T1nLVsysZ7\u002Bh8lks/hVA9TYQDc0QDQSyXiTQU0mMZMktpGqob6Xv9YyodFUREvAAo9djClBlf/LPOHbvTeVidaWlwsBzOMjvl59FYK\u002BH5p0mqcaQuMZZ02tUOLh57mxcrTuGyuQ4sWYnqZRvB0cl5IVhorPVWHGkoOe2wq8yuGYRXKxBZP3ZviOTWMk\u002Bl63mzs5e3unsRYvtAVsNxgsPDg2N/3bkFoMxO3GV24p6ZzNkSamnVM7XV5RdOd/hY2zLZ0EySIS/WP0ewe4J8/vInnGs7jyrlXrzWIilGgkODI/e3gXuxGb//G\u002BN3b2C3qZQU22muKaLBb8PpUPAWldN36BJNzlYsQMidiElQ5OOoFQDTCY1UYgshBaYliabAEJIyl4q3xI7fFkA17ZimubfcfB0AAugGbCZgcCbNUsRCURTq/ZLmgE5US7IcirO0EWNxXdtTKqsj84AF96GQiqZb9rnxxXSlXcXRWCFwq3rSXxQLLS5HE\u002BFNLYuRMjIpzcr3hdaXF3bfC4A1PsfI2RO\u002BLzI5/Z14It28Fc\u002BytBYfnZze\u002BHFqbm0opxuPHtzr14b/uJbL9\u002BXXf8LCnE6KaQGDAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-08-24T19:23:34.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "D:\\Working\\C#\\Practice\\POS_Crystal_WebForm\\Crystal_POS\\Default.aspx",
+              "RelativeDocumentMoniker": "Crystal_POS\\Default.aspx",
+              "ToolTip": "D:\\Working\\C#\\Practice\\POS_Crystal_WebForm\\Crystal_POS\\Default.aspx",
+              "RelativeToolTip": "Crystal_POS\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-08-24T19:22:42.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DisplayBill.aspx.cs",
+              "DocumentMoniker": "D:\\Working\\C#\\Practice\\POS_Crystal_WebForm\\POS_Crystal_WebForm\\DisplayBill.aspx.cs",
+              "RelativeDocumentMoniker": "POS_Crystal_WebForm\\DisplayBill.aspx.cs",
+              "ToolTip": "D:\\Working\\C#\\Practice\\POS_Crystal_WebForm\\POS_Crystal_WebForm\\DisplayBill.aspx.cs",
+              "RelativeToolTip": "POS_Crystal_WebForm\\DisplayBill.aspx.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABoAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-23T19:19:08.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DisplayBill.aspx",
+              "DocumentMoniker": "D:\\Working\\C#\\Practice\\POS_Crystal_WebForm\\POS_Crystal_WebForm\\DisplayBill.aspx",
+              "RelativeDocumentMoniker": "POS_Crystal_WebForm\\DisplayBill.aspx",
+              "ToolTip": "D:\\Working\\C#\\Practice\\POS_Crystal_WebForm\\POS_Crystal_WebForm\\DisplayBill.aspx",
+              "RelativeToolTip": "POS_Crystal_WebForm\\DisplayBill.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-08-23T18:28:16.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddBill.aspx.cs",
+              "DocumentMoniker": "D:\\Working\\C#\\Practice\\POS_Crystal_WebForm\\POS_Crystal_WebForm\\AddBill.aspx.cs",
+              "RelativeDocumentMoniker": "POS_Crystal_WebForm\\AddBill.aspx.cs",
+              "ToolTip": "D:\\Working\\C#\\Practice\\POS_Crystal_WebForm\\POS_Crystal_WebForm\\AddBill.aspx.cs",
+              "RelativeToolTip": "POS_Crystal_WebForm\\AddBill.aspx.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAewAwAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-23T10:08:57.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddBill.aspx",
+              "DocumentMoniker": "D:\\Working\\C#\\Practice\\POS_Crystal_WebForm\\POS_Crystal_WebForm\\AddBill.aspx",
+              "RelativeDocumentMoniker": "POS_Crystal_WebForm\\AddBill.aspx",
+              "ToolTip": "D:\\Working\\C#\\Practice\\POS_Crystal_WebForm\\POS_Crystal_WebForm\\AddBill.aspx",
+              "RelativeToolTip": "POS_Crystal_WebForm\\AddBill.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-08-23T07:54:42.722Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
