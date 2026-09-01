@@ -103,7 +103,7 @@
                 <label><span style="color:tomato;">*</span>Item Name: </label>
                 <div class="item-input-group">
                     <asp:TextBox ID="itemname" runat="server" placeholder="Enter item name" CssClass="input-fld" style="background-color:#d2cfcf;width:215px;" ReadOnly="true"></asp:TextBox>
-                    <button type="button" onclick="OpenPopuo()" class="popup-btn">PopUp</button>
+                    <button type="button" onclick="OpenPopup()" class="popup-btn">PopUp</button>
                 </div>
             </div>
             <div class="fld-container">
@@ -143,7 +143,7 @@
         var ConversionFactor = "";
         var ConversionUnit = "";
 
-        function OpenPopuo(){
+        function OpenPopup(){
             const url = "./PopUp.aspx";
             const name = "Item Master";
             const specs = "width=1000,height=500,left=200,top=100,popup=yes";

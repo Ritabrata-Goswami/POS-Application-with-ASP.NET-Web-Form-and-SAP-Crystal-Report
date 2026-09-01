@@ -25,6 +25,8 @@ namespace POS_Crystal_WebForm
                 hiddenItemName.Value = "";
                 hiddenUnit.Value = "";
                 hiddenTotalPrice.Value = "";
+                errmsg.Text = "";
+                sucsmsg.Text = "";
             }
         }
         protected void Submit_Bill(object sender, EventArgs e)
